@@ -3,7 +3,7 @@
 [![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/dgzmt/netease-news-collector-Openclaw-Skill)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-A Skill for Trae IDE to collect trending news from NetEase News across multiple categories.
+A universal AI assistant Skill for collecting trending news from NetEase News across multiple categories. Compatible with Trae IDE, OpenClaw, VS Code, OpenCode, and any other coding tools that support the Skill protocol.
 
 ## ✨ Features
 
@@ -31,11 +31,15 @@ A Skill for Trae IDE to collect trending news from NetEase News across multiple 
 
 ### 1. Install the Skill
 
+#### Trae IDE
 Copy the `.trae/skills/netease-news-collector/` directory to your Trae workspace's `.trae/skills/` directory.
+
+#### OpenClaw / VS Code / OpenCode / Other Tools
+Import the `SKILL.md` file content into your AI assistant's Skill system, or follow the Skill configuration method for your specific tool.
 
 ### 2. Use the Skill
 
-Simply type your request in Trae, for example:
+Simply type your request in your AI assistant (Trae, OpenClaw, VS Code, OpenCode, etc.), for example:
 
 ```
 Get me technology news

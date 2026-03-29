@@ -3,7 +3,7 @@
 [![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/yourusername/netease-news-collector)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-一个用于 Trae IDE 的 Skill，用于采集网易新闻各分类的热门资讯。
+一个通用的 AI 助手 Skill，用于采集网易新闻各分类的热门资讯。兼容 Trae IDE、OpenClaw、VS Code、OpenCode 及其他支持 Skill 协议的代码工具。
 
 ## ✨ 功能特性
 
@@ -30,11 +30,15 @@
 
 ### 1. 安装 Skill
 
+#### Trae IDE
 将 `.trae/skills/netease-news-collector/` 目录复制到您的 Trae 工作区的 `.trae/skills/` 目录下。
+
+#### OpenClaw / VS Code / OpenCode / 其他工具
+将 `SKILL.md` 文件内容导入到您的 AI 助手的 Skill 系统中，或按照对应工具的 Skill 配置方式进行安装。
 
 ### 2. 使用 Skill
 
-在 Trae 中直接输入指令，例如：
+在您的 AI 助手（Trae、OpenClaw、VS Code、OpenCode 等）中直接输入指令，例如：
 
 ```
 获取科技类新闻
